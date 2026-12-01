@@ -307,7 +307,18 @@ und Server hin- und herwandert und was in `_daten` liegt.
   `plannedOccurrences()` geprüft (`isSchoolHoliday()`); `singles` sind davon
   nicht betroffen – Einzeltermine finden immer statt, unabhängig von Ferien.
   Weitere Kantone/Gemeinden würden eine zweite Liste plus Auswahl in den
-  Team-Einstellungen brauchen, aktuell ist nur Bülach hinterlegt.
+  Team-Einstellungen brauchen, aktuell ist nur Bülach hinterlegt. Quelle: der
+  offizielle "Ferienplan" der Schulgemeinde Bülach (als PDF auf buelach.ch
+  veröffentlicht, zuletzt "Ferienplan 2026 bis 2029"); `"to"` ist jeweils der
+  Freitag der letzten Ferienwoche + 1 Tag, so wie im Originaldokument über alle
+  Ferientypen konsistent gehandhabt. **Sportferien (Februar) fehlten bis
+  November 2026 komplett in der Liste** – nachgetragen für 2027–2029, soweit
+  durch die offizielle Quelle belegt; spätere Jahre sind dort noch nicht
+  veröffentlicht und deshalb bewusst nicht ergänzt (kein Erfinden von Daten).
+  Wer die Liste erweitert: neuen Ferienplan-PDF-Link bei buelach.ch suchen,
+  nicht raten oder von einer Nachbargemeinde übernehmen – die Gemeinden legen
+  ihre Ferien (insbesondere die Sportferien) unabhängig voneinander fest und
+  weichen oft um ca. eine Woche voneinander ab.
 - **Status-Werte** in `availability[occId][coachId].status`: genau
   `"confirmed" | "uncertain" | "declined"` (UI: 👍 Verfügbar / ❓ Ungewiss /
   👎 Nicht verfügbar), `reason` (optional, Freitext) nur bei `"declined"`

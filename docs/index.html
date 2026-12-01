@@ -576,10 +576,18 @@ function dowOf(isoStr){ var d = parseISO(isoStr); return d ? d.getDay() : 0; }
 
 // Schulferien Bülach - fest hinterlegt, da amtlich und über Jahre im Voraus bekannt.
 // Wöchentliche Serien lassen diese Zeiträume standardmässig aus (siehe plannedOccurrences()).
+// Quelle: offizieller "Ferienplan 2026 bis 2029", Primar-/Sekundarschulgemeinde
+// Buelach (https://www.buelach.ch/_docn/6624647/Ferienplan_2026_2029.pdf).
+// "to" ist jeweils der Freitag der letzten Ferienwoche + 1 Tag (so im Original
+// konsistent gehandhabt, z. B. Weihnachtsferien 2027 bis Fr 31.12. -> "to":
+// 2028-01-01). Sportferien (Februar) fehlten bisher komplett in dieser Liste -
+// nachgetragen fuer 2027-2029, soweit durch diese Quelle belegt; 2030 und
+// spaeter sind beim Buelacher Ferienplan noch nicht veroeffentlicht, daher
+// hier bewusst nicht erfunden.
 var HOLIDAYS_BUELACH = [
-  {from:"2026-07-13", to:"2026-08-15"}, {from:"2026-10-05", to:"2026-10-17"}, {from:"2026-12-21", to:"2027-01-02"},
-  {from:"2027-04-26", to:"2027-05-08"}, {from:"2027-07-19", to:"2027-08-21"}, {from:"2027-10-11", to:"2027-10-23"}, {from:"2027-12-20", to:"2028-01-01"},
-  {from:"2028-04-17", to:"2028-04-29"}, {from:"2028-07-17", to:"2028-08-19"}, {from:"2028-10-09", to:"2028-10-21"}, {from:"2028-12-25", to:"2029-01-06"},
+  {from:"2026-07-13", to:"2026-08-15"}, {from:"2026-10-05", to:"2026-10-17"}, {from:"2026-12-21", to:"2027-01-02"}, {from:"2027-02-15", to:"2027-02-27"},
+  {from:"2027-04-26", to:"2027-05-08"}, {from:"2027-07-19", to:"2027-08-21"}, {from:"2027-10-11", to:"2027-10-23"}, {from:"2027-12-20", to:"2028-01-01"}, {from:"2028-02-14", to:"2028-02-26"},
+  {from:"2028-04-17", to:"2028-04-29"}, {from:"2028-07-17", to:"2028-08-19"}, {from:"2028-10-09", to:"2028-10-21"}, {from:"2028-12-25", to:"2029-01-06"}, {from:"2029-02-12", to:"2029-02-24"},
   {from:"2029-04-23", to:"2029-05-05"}, {from:"2029-07-16", to:"2029-08-18"}, {from:"2029-10-08", to:"2029-10-20"}, {from:"2029-12-24", to:"2030-01-05"},
   {from:"2030-04-22", to:"2030-05-04"}, {from:"2030-07-15", to:"2030-08-17"}, {from:"2030-10-07", to:"2030-10-19"}, {from:"2030-12-23", to:"2031-01-05"},
   {from:"2031-04-14", to:"2031-04-26"}, {from:"2031-07-14", to:"2031-08-16"}, {from:"2031-10-06", to:"2031-10-18"}, {from:"2031-12-22", to:"2032-01-03"},
