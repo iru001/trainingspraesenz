@@ -2,7 +2,7 @@
 
 Diese Datei ist die Übergabe an jedes weitere System, das an diesem Projekt arbeitet. Zu Beginn lesen, vor dem Abschluss der eigenen Änderung nachtragen. Keine PINs und keine Inhalte aus der Google-Tabelle hier eintragen.
 
-**Zuletzt nachgetragen:** 10. November 2026, 23:25 Uhr (Europe/Zurich)
+**Zuletzt nachgetragen:** 1. Dezember 2026 (Europe/Zurich)
 
 ## Wo die Arbeit liegt
 
@@ -42,8 +42,17 @@ Am 10. November 2026, 22:11 Uhr (Europe/Zurich), nur gelesen, nichts geschrieben
 
 Am 10. November 2026, 23:25 Uhr (Europe/Zurich), wurden fehlende Hallenturnier-Termine in `_daten` ergänzt, ohne neue Spieler und ohne Aufgebote. FA 2018: 6 neue Termine, 5 bestehende Hallenturniere unverändert. D9b: 5 neue Termine. Unbekannte Startzeit bleibt leer und steht als «Zeit offen» in der Bezeichnung. «nicht bestätigt» steht in der Bezeichnung. Die Blätter `Termine` und `Aufgebote` zeichnet die App beim nächsten Speichern neu. In der App sind die Termine nach einem Neuladen sichtbar.
 
+## Sportferien (1. Dezember 2026)
+
+- Commit `4f9a525` auf `main`: `HOLIDAYS_BUELACH` in `docs/index.html` um die Sportferien ergänzt, die bisher ganz fehlten: 15.–26.02.2027, 14.–25.02.2028, 12.–23.02.2029 (`to` = Freitag + 1 Tag, wie bei den übrigen Einträgen).
+- Quelle: offizieller «Ferienplan 2026 bis 2029» der Schulgemeinde Bülach, https://www.buelach.ch/_docn/6624647/Ferienplan_2026_2029.pdf. Die übrigen Einträge der Liste stimmen mit diesem Dokument überein.
+- Ab 2030 sind die Bülacher Sportferien noch nicht veröffentlicht und deshalb nicht eingetragen.
+- Gilt für alle Teams, da die Ferienliste im gemeinsamen Code liegt. Nur Frontend, kein Apps-Script-Redeploy nötig.
+- Tests: `npm test` 21/21 grün.
+
 ## Offen
 
+- Sportferien ab 2030 nachtragen, sobald Bülach den nächsten Ferienplan veröffentlicht.
 - Das Skript wurde in den automatischen Tests nur gegen den Nachbau in `tests/gas-harness.mjs` ausgeführt. Die eine echte Speicherung bei D9b ist angekommen; ein zweites Team und ein Konfliktfall in der echten Tabelle sind damit nicht geprüft.
 
 ## Nicht nebenbei ändern
